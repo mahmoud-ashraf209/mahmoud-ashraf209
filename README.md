@@ -11,7 +11,7 @@ Architectural engineer based in Cairo, Egypt. 2025 graduate of Tanta University 
 ## Experience
 - **Architectural Technical Office Engineer, MASSIVE DESIGN, Cairo** (current): shop drawings and execution drawings for bank-branch finishing
 - **El-Reda Construction Company**: architectural and finishing shop drawings for Om El-Masryeen Hospital, Giza; architectural and masonry shop drawings with facade marble quantities for the Court of Cassation, New Administrative Capital
-- **ASG, Engineering Consulting Office** (back office for KSA projects): Saudi Building Code based exterior and residential design
+- **ASG, Engineering Consulting Office**: trained there during college, then hired; back office for KSA projects, Saudi Building Code based exterior and residential design
 - **Freelance**: Saudi Building Code exterior (facade) design and plans
 
 ## Tools
